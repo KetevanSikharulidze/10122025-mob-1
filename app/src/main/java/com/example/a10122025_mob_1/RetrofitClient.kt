@@ -15,7 +15,7 @@ object RetrofitClient {
             .build()
     }
 
-    val apiService: ServiceApi by lazy {
-        retrofit.create(ServiceApi::class.java)
+    val apiService: ApiService by lazy {
+        retrofit.create(ApiService::class.java)
     }
 }
